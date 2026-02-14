@@ -1,0 +1,4 @@
+"Modele","MAE","RMSE","MAPE"
+"Régression Linéaire",8565.18,10846.57,Inf
+"Random Forest",9546.58,12015.31,Inf
+"LSTM (Deep Learning)",15773.18,19838.56,120376.94

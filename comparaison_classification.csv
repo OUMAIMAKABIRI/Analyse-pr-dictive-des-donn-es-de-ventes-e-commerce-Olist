@@ -1,0 +1,3 @@
+"Modèle","Accuracy","Kappa"
+"Régression Linéaire",0.8,0.412117576484703
+"Random Forest",0.8,0.371593459442129

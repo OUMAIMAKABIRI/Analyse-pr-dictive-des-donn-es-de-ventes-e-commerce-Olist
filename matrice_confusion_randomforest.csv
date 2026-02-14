@@ -1,0 +1,10 @@
+"Prediction","Reference","Freq"
+"Faible","Faible",5
+"Moyen","Faible",5
+"Élevé","Faible",2
+"Faible","Moyen",0
+"Moyen","Moyen",4
+"Élevé","Moyen",18
+"Faible","Élevé",0
+"Moyen","Élevé",3
+"Élevé","Élevé",103
